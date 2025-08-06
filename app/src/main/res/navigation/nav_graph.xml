@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph.xml"
+    app:startDestination="@id/channelListFragment">
+    <fragment
+        android:id="@+id/channelListFragment"
+        android:name="com.example.tv.presentation.ui.fragments.ChannelListFragment"
+        android:label="ChannelList">
+        <action
+            android:id="@+id/action_channelList_to_player"
+            app:destination="@id/playerFragment"
+            app:popUpTo="@id/channelListFragment"
+            app:popUpToInclusive="false">
+            <argument
+                android:name="channelId"
+                app:argType="integer" />
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/playerFragment"
+        android:name="com.example.tv.presentation.ui.fragments.PlayerFragment"
+        android:label="Player" />
+    <argument
+        android:name="channelId"
+        app:argType="integer" />
+</navigation>

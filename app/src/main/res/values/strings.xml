@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TV</string>
+    <string name="channel_logo">channelLogo</string>
+    <string name="player_channel_id_error">ChannelId отсутствует</string>
+</resources>
